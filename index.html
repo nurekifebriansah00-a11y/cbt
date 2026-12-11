@@ -2153,13 +2153,13 @@
 
     /* ================= KONFIGURASI SUPABASE (WAJIB DIISI SEBELUM UPLOAD KE GITHUB) ================= */
     const SUPABASE_CONFIG = {
-      url: 'heejukwpwtexcxsjezpv',
+      url: 'https://heejukwpwtexcxsjezpv.supabase.co',
       anonKey: 'sb_publishable_XWpTwBv7YGQTJ_alCqts9Q_EjJN6vRA',
       bucket: 'cbt-assets'
     };
 
     function getSupabaseConfig() {
-      const url = (heejukwpwtexcxsjezpv || '').replace(/\/+$/, '');
+      const url = (https://heejukwpwtexcxsjezpv.supabase.co|| '').replace(/\/+$/, '');
       const key = (sb_publishable_XWpTwBv7YGQTJ_alCqts9Q_EjJN6vRA || '').trim();
       if (!url || url.includes('PROYEK_ANDA') || !key || key.includes('GANTI_ANON')) {
         throw new Error('Konfigurasi SUPABASE_CONFIG di index.html belum diisi dengan Project URL dan Anon Key Supabase Anda.');
